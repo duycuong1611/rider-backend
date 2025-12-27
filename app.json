@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "b10bb0ca-1614-4567-9768-0aa414721a6b"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.cuongnguyen124.riderbackend",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    }
+  }
+}
